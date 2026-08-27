@@ -49,6 +49,15 @@ export default function Portfolio() {
     },
     {
       id: 2,
+      title: "Hubz News",
+      category: "fullstack",
+      description: "Full-stack digital news platform featuring dynamic article indexing, media content management, relational database handling, and secure web services. This is the most recent in a series of journalism websites created while working at the Media Hub Eldoret office as an IT professional creating and updating journalism web platforms.",
+      tags: ["React / Next.js", "Python / Flask", "PostgreSQL", "Database Design", "JWT"],
+      demoUrl: "https://hubz-8kor.onrender.com/",
+      githubUrl: "#"
+    },
+    {
+      id: 3,
       title: "Patomax Portal",
       category: "fullstack",
       description: "Full-stack web application showcasing custom database architecture, secure payment request flows, role-based auth, and API integrations. It is also recent in a series of websites used to resell airtime and data bundles from Safaricom to any network.",
@@ -57,7 +66,7 @@ export default function Portfolio() {
       githubUrl: "#"
     },
     {
-      id: 3,
+      id: 4,
       title: "Note App",
       category: "static",
       description: "Personalized application from FAB Software allowing users to save a daily to-do list, receive daily quotes, and sync events to the calendar.",
@@ -66,12 +75,12 @@ export default function Portfolio() {
       githubUrl: "#"
     },
     {
-      id: 4,
+      id: 5,
       title: "Portfolio Website",
       category: "static",
       description: "This portfolio website showcasing my full-stack expertise, engineering projects, and IT support capabilities.",
       tags: ["Vite / React", "Tailwind CSS", "Framer Motion", "Client Interface"],
-      demoUrl: "http://localhost:5173/",
+      demoUrl: "https://cv-hp9a.onrender.com",
       githubUrl: "#"
     }
   ];
